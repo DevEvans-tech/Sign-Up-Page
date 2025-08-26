@@ -1,0 +1,110 @@
+.Sign_up_container {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Sign_up_wrapper {
+  width: 30%;
+  height: 80%;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 20px;
+}
+
+.Sign_header {
+  width: 100%;
+  height: 10%;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Sign_header h1 {
+  font-size: 20px;
+  color: rgb(111, 249, 61);
+}
+
+.Name_Holder {
+  width: 90%;
+  /* height: 50px; */
+  /* background-color: red; */
+  display: flex;
+  gap: 20px;
+}
+
+.Sign_up_wrapper input {
+  width: 90%;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px rgb(163, 163, 163);
+  font-size: 16px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 10px;
+  outline: none;
+}
+
+.Button_container {
+  width: 90%;
+  height: 30%;
+  /* background-color: red; */
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+  gap: 15px;
+}
+
+.Button_container button {
+  width: 100%;
+  height: 40px;
+  background-color: rgb(111, 249, 61);
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  font-size: 18px;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.Button_container p {
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  color: lightgrey;
+}
+
+.Button_container span {
+  color: rgb(111, 249, 61);
+  cursor: pointer;
+}
+
+.Eye_Image_Holder {
+  width: 90%;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px rgb(163, 163, 163);
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  box-shadow: none;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.Eye_Image_Holder input {
+  width: 90%;
+  height: 90%;
+  /* background: transparent; */
+  border: none;
+  box-shadow: none;
+}

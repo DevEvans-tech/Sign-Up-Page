@@ -1,0 +1,139 @@
+.Login_page {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Login_container {
+  width: 100%;
+  height: 80%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Login_wrapper {
+  width: 30%;
+  height: 70%;
+  background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 20px;
+  padding-top: 30px;
+}
+
+.Login_header {
+  width: 100%;
+  height: 10%;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Login_header h1 {
+  color: rgb(111, 249, 61);
+  font-size: 20px;
+}
+
+.Login_wrapper input {
+  width: 90%;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px rgb(163, 163, 163);
+  font-size: 18px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 10px;
+  outline: none;
+  /* padding-top: 20px; */
+}
+
+.Image_holder {
+  width: 100%;
+  height: 30px;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* padding-top: 20px; */
+}
+
+.Image_holder p {
+  color: black;
+}
+
+.Image_tick {
+  width: 25px;
+  background-color: rgb(111, 249, 61);
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.Image {
+  color: white;
+  font-size: 25px;
+}
+
+.Button_Container {
+  width: 90%;
+  height: 30%;
+  /* background-color: red; */
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+  gap: 15px;
+}
+
+.Button_Container button {
+  width: 100%;
+  height: 40px;
+  background-color: rgb(111, 249, 61);
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  font-size: 16px;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  /* font-size: 20px; */
+}
+
+.Button_Container p {
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  color: lightgrey;
+}
+
+.Eye_Image {
+  width: 90%;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px rgb(163, 163, 163);
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  box-shadow: none;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.Eye_Image input {
+  width: 90%;
+  height: 90%;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
